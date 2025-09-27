@@ -1,0 +1,304 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    min-height: 100vh;
+    padding: 0;
+}
+.header {
+    background-color: #2c2c2c;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #444;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-item {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-item:hover {
+    color: #1db584;
+}
+.nav-image{
+    width: 100px;
+    height: 100px;
+    margin-right: 30px;
+    border-radius: 50%;
+}
+
+.logo {
+    background: linear-gradient(45deg, #4a4a4a, #6a6a6a);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 15px;
+    font-style: italic;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.main-container {
+    display: flex;
+    padding: 30px;
+    gap: 30px;
+    min-height: calc(100vh - 80px);
+}
+
+.sidebar {
+    background: linear-gradient(145deg, #1db584, #15a06e);
+    border-radius: 25px;
+    padding: 30px;
+    width: 300px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.sidebar h2 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.sidebar-divider {
+    height: 2px;
+    background: rgba(255,255,255,0.3);
+    margin-bottom: 30px;
+    border-radius: 1px;
+}
+
+.sidebar-item {
+    background: white;
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    
+}
+
+.sidebar-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.sidebar-item span {
+    font-weight: 600;
+    color: #333;
+}
+
+.arrow {
+    font-size: 18px;
+    color: #666;
+}
+
+.main-content {
+    flex: 1;
+    background: white;
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.food-tracker-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.food-tracker-title h1 {
+    font-size: 48px;
+    color: #999;
+    font-style: italic;
+    font-weight: 300;
+    margin-bottom: 10px;
+    letter-spacing: 3px;
+}
+
+.title-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #ccc, transparent);
+    margin: 20px auto;
+    width: 60%;
+}
+
+.food-tracker-title p {
+    font-size: 20px;
+    color: #999;
+    font-style: italic;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+.food-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e1e5e9;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: white;
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.submit-btn {
+    background: linear-gradient(45deg, #1db584, #15a06e);
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: block;
+    margin: 30px auto 0;
+    box-shadow: 0 4px 15px rgba(29, 181, 132, 0.3);
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(29, 181, 132, 0.4);
+}
+.meals-list {
+    margin-top: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.meals-list h3 {
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.meal-item {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    border-left: 5px solid #1db584;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.meal-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+}
+
+.meal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.meal-name {
+    font-weight: 700;
+    color: #2c3e50;
+    font-size: 18px;
+}
+
+.meal-details-grid {
+    display: grid;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    background: linear-gradient(#f8f9ff, #e8f4fd);
+    border-radius: 10px;
+    border: 1px solid #e1e8ed;
+}
+
+.detail-label {
+    font-size: 12px;
+    color: #7f8c8d;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+}
+
+.detail-value {
+    font-size: 14px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.meal-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.delete-btn {
+    background: linear-gradient(45deg, #ff4757, #ff3742);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(255, 71, 87, 0.3);
+}
+
+.delete-btn:hover {
+    background: linear-gradient(45deg, #ff3742, #ff2730);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(255, 71, 87, 0.4);
+}
+.txt{
+    color: black;
+    text-decoration: none;  
+}
